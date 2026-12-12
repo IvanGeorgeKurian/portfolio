@@ -24,9 +24,9 @@ const ProjectCardData = [
 
     {
         imgsrc: Project_3,
-        title: "⏳ Coming Soon",
-        text: "Still putting the pieces together. A fresh project is coming to this spot very soon.",
-        view: "https://infraxdatasolutions.com/"
+        title: "Technical Support Associate — Firstsource Solutions Ltd",
+        text: "Provided technical support to customers by handling queries, troubleshooting problems, and resolving issues while maintaining service quality standards. Strengthened skills in problem-solving, customer communication, and clear explanation of technical solutions.",
+        view: "https://www.firstsource.com/"
     }
 
 
